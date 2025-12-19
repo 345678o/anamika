@@ -1,0 +1,446 @@
+.rules-page {
+  padding: 40px 0;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.rules-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.rules-header h1 {
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+}
+
+.rules-header p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+.rules-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.rules-section {
+  background: var(--color-white);
+  padding: 40px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 15px var(--shadow-light);
+}
+
+.rules-section h2 {
+  font-size: 2rem;
+  color: var(--text-primary);
+  margin-bottom: 30px;
+  border-bottom: 3px solid var(--color-primary);
+  padding-bottom: 15px;
+}
+
+/* General Rules */
+.rules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.rule-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  border-left: 4px solid var(--color-primary);
+}
+
+.rule-icon {
+  font-size: 2rem;
+  margin-top: 5px;
+}
+
+.rule-content h3 {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.rule-content p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Time Restrictions */
+.time-restrictions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 25px;
+}
+
+.restriction-card {
+  background: var(--gradient-primary);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.restriction-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  text-align: center;
+  color: white;
+  font-weight: 700;
+}
+
+.restriction-details p {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: white;
+}
+
+.restriction-details strong {
+  font-weight: 700;
+  color: white;
+}
+
+/* Student Access */
+.access-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.access-card {
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+}
+
+.access-card.btech {
+  background: var(--gradient-primary);
+}
+
+.access-card.mba {
+  background: var(--gradient-secondary);
+}
+
+.access-card.medical {
+  background: var(--gradient-tertiary);
+}
+
+.access-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: white;
+  font-weight: 700;
+}
+
+.access-details h4 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  margin-top: 15px;
+  color: white;
+  font-weight: 600;
+}
+
+.access-details ul {
+  list-style: none;
+  padding: 0;
+}
+
+.access-details li {
+  padding: 5px 0;
+  position: relative;
+  padding-left: 20px;
+  color: white;
+}
+
+.access-details li:before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+  color: white;
+}
+
+/* Etiquette */
+.etiquette-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.etiquette-item {
+  background: var(--bg-secondary);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  border-top: 4px solid var(--color-primary);
+}
+
+.etiquette-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.etiquette-item h3 {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+}
+
+.etiquette-item ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.etiquette-item li {
+  padding: 5px 0;
+  color: var(--text-secondary);
+  position: relative;
+  padding-left: 20px;
+}
+
+.etiquette-item li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--color-success);
+  font-weight: bold;
+}
+
+/* Penalties */
+.penalties-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.penalty-item {
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 5px solid;
+}
+
+.penalty-item.warning {
+  background: rgba(255, 152, 0, 0.1);
+  border-left-color: var(--color-warning);
+}
+
+.penalty-item.suspension {
+  background: rgba(46, 125, 50, 0.1);
+  border-left-color: var(--color-primary);
+}
+
+.penalty-item.ban {
+  background: rgba(27, 94, 32, 0.15);
+  border-left-color: var(--color-secondary);
+}
+
+.penalty-item h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.penalty-item ul {
+  list-style: none;
+  padding: 0;
+}
+
+.penalty-item li {
+  padding: 3px 0;
+  color: var(--text-secondary);
+  position: relative;
+  padding-left: 20px;
+}
+
+.penalty-item li:before {
+  content: "⚠";
+  position: absolute;
+  left: 0;
+}
+
+/* Facilities */
+.facilities-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.facility-card {
+  background: var(--bg-secondary);
+  padding: 25px;
+  border-radius: 15px;
+  border-top: 4px solid var(--color-success);
+}
+
+.facility-card h3 {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+}
+
+.facility-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.facility-card li {
+  padding: 5px 0;
+  color: var(--text-secondary);
+  position: relative;
+  padding-left: 20px;
+}
+
+.facility-card li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--color-success);
+  font-weight: bold;
+}
+
+/* Emergency */
+.emergency-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.emergency-card {
+  background: var(--gradient-tertiary);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.emergency-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: white;
+  font-weight: 700;
+}
+
+.emergency-card p {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  color: white;
+}
+
+.emergency-card strong {
+  font-weight: 700;
+  color: white;
+}
+
+/* Footer */
+.rules-footer {
+  background: var(--gradient-primary);
+  color: white;
+  padding: 40px;
+  border-radius: 15px;
+  margin-top: 30px;
+}
+
+.footer-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  text-align: center;
+  color: white;
+  font-weight: 700;
+}
+
+.footer-content p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+  opacity: 0.95;
+  color: white;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.footer-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .rules-page {
+    padding: 20px 0;
+  }
+
+  .rules-header h1 {
+    font-size: 2rem;
+  }
+
+  .rules-section {
+    padding: 25px 20px;
+    margin-bottom: 20px;
+  }
+
+  .rules-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .rule-item {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .time-restrictions {
+    grid-template-columns: 1fr;
+  }
+
+  .access-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .etiquette-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facilities-info {
+    grid-template-columns: 1fr;
+  }
+
+  .emergency-info {
+    grid-template-columns: 1fr;
+  }
+
+  .rules-footer {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .rules-section {
+    padding: 20px 15px;
+  }
+
+  .rules-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .rule-item {
+    padding: 15px;
+  }
+
+  .restriction-card,
+  .access-card,
+  .etiquette-item,
+  .facility-card,
+  .emergency-card {
+    padding: 20px 15px;
+  }
+
+  .rules-footer {
+    padding: 20px 15px;
+  }
+}

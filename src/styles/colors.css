@@ -1,0 +1,82 @@
+/* MLRIT Sports Hub - Green Theme Color System */
+:root {
+  /* Primary Green Colors */
+  --color-primary: #2E7D32;        /* Green 700 */
+  --color-secondary: #388E3C;      /* Green 600 */
+  --color-tertiary: #4CAF50;       /* Green 500 */
+  --color-accent: #81C784;         /* Green 300 */
+  --color-light: #C8E6C9;          /* Green 100 */
+  --color-lighter: #E8F5E8;        /* Green 50 */
+  --color-lightest: #F1F8E9;       /* Very Light Green */
+  --color-mint: #A5D6A7;           /* Green 200 */
+  --color-sage: #66BB6A;           /* Green 400 */
+  
+  /* Neutral Colors */
+  --color-white: #FFFFFF;
+  --color-gray-50: #F9FAFB;
+  --color-gray-100: #F3F4F6;
+  --color-gray-200: #E5E7EB;
+  --color-gray-300: #D1D5DB;
+  --color-gray-400: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1F2937;
+  --color-gray-900: #111827;
+  
+  /* Semantic Colors */
+  --color-success: #4CAF50;        /* Green 500 */
+  --color-warning: #FF9800;        /* Orange 500 */
+  --color-error: #F44336;          /* Red 500 */
+  --color-info: #2196F3;           /* Blue 500 */
+  
+  /* Background Colors */
+  --bg-primary: var(--color-white);
+  --bg-secondary: var(--color-lightest);
+  --bg-tertiary: var(--color-lighter);
+  --bg-dark: var(--color-gray-900);
+  --bg-accent: var(--color-light);
+  --bg-soft: var(--color-lighter);
+  --bg-mint: var(--color-mint);
+  
+  /* Text Colors */
+  --text-primary: var(--color-gray-900);
+  --text-secondary: var(--color-gray-600);
+  --text-tertiary: var(--color-gray-500);
+  --text-light: var(--color-white);
+  --text-muted: var(--color-gray-400);
+  
+  /* Border Colors */
+  --border-light: var(--color-gray-200);
+  --border-medium: var(--color-gray-300);
+  --border-dark: var(--color-gray-400);
+  
+  /* Shadow System */
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --shadow-medium: rgba(0, 0, 0, 0.15);
+  --shadow-dark: rgba(0, 0, 0, 0.2);
+  
+  /* Gradient System */
+  --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  --gradient-secondary: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-tertiary) 100%);
+  --gradient-tertiary: linear-gradient(135deg, var(--color-tertiary) 0%, var(--color-accent) 100%);
+  --gradient-light: linear-gradient(135deg, var(--color-accent) 0%, var(--color-light) 100%);
+  --gradient-soft: linear-gradient(135deg, var(--color-light) 0%, var(--color-lighter) 100%);
+  --gradient-mint: linear-gradient(135deg, var(--color-mint) 0%, var(--color-accent) 100%);
+  --gradient-sage: linear-gradient(135deg, var(--color-sage) 0%, var(--color-tertiary) 100%);
+  --gradient-dark: linear-gradient(135deg, var(--color-gray-900) 0%, var(--color-gray-800) 100%);
+  --gradient-white: linear-gradient(135deg, var(--color-white) 0%, var(--color-lightest) 100%);
+  --gradient-success: linear-gradient(135deg, var(--color-success) 0%, var(--color-sage) 100%);
+  --gradient-warning: linear-gradient(135deg, var(--color-warning) 0%, #FFB74D 100%);
+  --gradient-error: linear-gradient(135deg, var(--color-error) 0%, #EF5350 100%);
+  
+  /* Glass Effects */
+  --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+  --gradient-glass-light: linear-gradient(135deg, rgba(232, 245, 232, 0.8) 0%, rgba(200, 230, 201, 0.6) 100%);
+  --gradient-mesh-1: radial-gradient(circle at 20% 80%, rgba(46, 125, 50, 0.08) 0%, transparent 50%),
+                     radial-gradient(circle at 80% 20%, rgba(76, 175, 80, 0.08) 0%, transparent 50%);
+  --gradient-mesh-2: radial-gradient(circle at 40% 40%, rgba(129, 199, 132, 0.06) 0%, transparent 50%),
+                     radial-gradient(circle at 60% 60%, rgba(200, 230, 201, 0.06) 0%, transparent 50%);
+  --gradient-mesh-light: radial-gradient(circle at 30% 70%, rgba(165, 214, 167, 0.1) 0%, transparent 50%),
+                         radial-gradient(circle at 70% 30%, rgba(232, 245, 232, 0.1) 0%, transparent 50%);
+}
